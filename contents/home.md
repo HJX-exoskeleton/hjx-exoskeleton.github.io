@@ -5,7 +5,7 @@
 He obtained a master's degree in Robotics Engineering from the School of Mechanical Engineering at Jiangnan University in China, and is currently pursuing a doctoral degree in Intelligent Science and Technology at Fudan University in China.
 
 #### Email
-6230811010@stu.jiangnan.edu.cn
+hjx_exoskeleton@163.com
 
 #### Education
 Ph.D., Intelligent Science and Technology, Fudan University, 2026- \
