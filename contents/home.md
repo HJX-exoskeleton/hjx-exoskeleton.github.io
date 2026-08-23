@@ -14,7 +14,7 @@ B.E., Mechanism Design, Manufacture and Automation, Nanjing Institute of Technol
 
 #### Research Interests
 Artificial Intelligence Generated Content, Embodied Intelligence, Humanoid Robot,\
-Imitation Learning, Reinforcement Learning, Exoskeleton, Fractal Gripper.
+Imitation Learning, Reinforcement Learning, Exoskeleton, Dexterous Hand.
 
 #### Internship Experience
 2024.3.4 —— 2024.7.1 ： 求之科技（无锡）有限公司\

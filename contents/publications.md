@@ -11,6 +11,8 @@
 
 - Yangyang Peng, Fengxin Sun, Jiayi Wen, <strong>Jiaxin Huang</strong> and Ruru Pan* (2026). Hierarchically Structured E-Textiles with Embodied Multimodal Signal Decoupling for Conformable Sensing Interfaces. <strong>Advanced Functional Materials.</strong> [[Paper]](https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.75532)
 
+- <strong>Jiaxin Huang</strong>, Hanyu Liu, Yunsheng Ma, Jian Shen, Yilin Zheng, Jiayi Wen and Zhigong Song* (2026). FEWT: Frequency-Enhanced Wavelet-based Transformer for Multimodal Wheeled Bimanual Manipulation. <strong>SmartBot.</strong> [[Paper]](https://)
+
 - <strong>Jiaxin Huang</strong>, Hanyu Liu, Yunsheng Ma, Jian Shen, Yilin Zheng, Jiayi Wen, Baishu Wan, Pan Li and Zhigong Song* (2025). FEWT: Improving Humanoid Robot Perception with Frequency-Enhanced Wavelet-based Transformers. <strong>ArXiv.</strong> [[Paper]](https://arxiv.org/abs/2509.11109)
 
 - Hanyu Liu, Yunsheng Ma, <strong>Jiaxin Huang</strong>, Keqiang Ren, Jiayi Wen, Yilin Zheng, Baishu Wan, Pan Li, Jiejun Hou, Haoru Luan, Zhihua Wang and Zhigong Song* (2025). RoboMatch: A Mobile-Manipulation Teleoperation Platform with Auto-Matching Network Architecture for Long-Horizon Tasks. <strong>Accepted 2026 ICRA.</strong> [[Paper]](https://arxiv.org/abs/2509.08522)
@@ -19,4 +21,4 @@
 
 - 马运圣, 刘涵裕, <strong>黄嘉昕</strong>, 温嘉懿, 郑义林, 任轲强, 蹇涛, 王志华, 宋智功* (2025). 触觉分形夹爪：面向力反馈遥操作抓取的设计与应用. <strong>《机器人》.</strong> [[Paper]](https://kns.cnki.net/kcms2/article/abstract?v=5qKCSu-RHiiZ82DdrInPylfXL2Ew5GwrB7mo-EYL_uFW69rOKvCHGGQ9WT_Ts4X9Coy0WTpSW4pDd9lI4v2cK_tVfuI69d3FNceBHCOkGiAf818Nbfe9fdR6hUMAH8bZ_egdcUyoRfcBsYTOQdXVLq5tRbq3Ofx6YKiMWENnp3-vUhnvMiPTLddkeham2SmBpjh3TU9LEHY&uniplatform=NZKPT&captchaId=392d5757-4e9a-42c0-afc4-85d7b53416a6)
 
-- 硕士期间--发明专利授权7项, 另有发明专利在审3项.
+- 硕士期间--发明专利授权8项, 另有发明专利在审2项.
