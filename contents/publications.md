@@ -9,7 +9,9 @@
 
 - Yangyang Peng, Fengxin Sun, Jiayi Wen, <strong>Jiaxin Huang</strong> and Ruru Pan* (2026). Hierarchically Structured E-Textiles with Embodied Multimodal Signal Decoupling for Conformable Sensing Interfaces. <strong>Advanced Functional Materials.</strong> [[Paper]](https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.75532)
 
-- <strong>Jiaxin Huang</strong>, Hanyu Liu, Yunsheng Ma, Jian Shen, Yilin Zheng, Jiayi Wen and Zhigong Song* (2026). FEWT: Frequency-Enhanced Wavelet-based Transformer for Multimodal Wheeled Bimanual Manipulation. <strong>SmartBot.</strong> [[Paper]](https://)
+- <strong>Jiaxin Huang</strong>, Hanyu Liu, Yunsheng Ma, Jian Shen, Yilin Zheng, Jiayi Wen and Zhigong Song* (2026). FEWT: Frequency-Enhanced Wavelet-based Transformer for Multimodal Wheeled Bimanual Manipulation. <strong>SmartBot.</strong> [[Paper]](https://onlinelibrary.wiley.com/doi/10.1002/smb2.70058)
+
+- Yunsheng Ma, Xinran Li, Jiayi Wen, <strong>Jiaxin Huang</strong>, Hanyu Liu, Keqiang Ren, Tao Jian, Zhihua Wang and Zhigong Song* (2026). Bio-inspired hierarchical flexible fabric glove enables low-cost full-palm tactile sensing. <strong>Chemical Engineering Journal.</strong> [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S1385894726090406)
 
 - Hanyu Liu, Yunsheng Ma, <strong>Jiaxin Huang</strong>, Keqiang Ren, Jiayi Wen, Yilin Zheng, Baishu Wan, Pan Li, Jiejun Hou, Haoru Luan, Zhihua Wang and Zhigong Song* (2025). RoboMatch: A Mobile-Manipulation Teleoperation Platform with Auto-Matching Network Architecture for Long-Horizon Tasks. <strong>Accepted 2026 ICRA.</strong> [[Paper]](https://arxiv.org/abs/2509.08522)
 
