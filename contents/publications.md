@@ -17,8 +17,12 @@
 
 - Hanyu Liu, Yunsheng Ma, <strong>Jiaxin Huang</strong>, Keqiang Ren, Jiayi Wen, Yilin Zheng, Baishu Wan, Pan Li, Jiejun Hou, Haoru Luan, Zhihua Wang and Zhigong Song* (2025). RoboMatch: A Mobile-Manipulation Teleoperation Platform with Auto-Matching Network Architecture for Long-Horizon Tasks. <strong>Accepted 2026 ICRA.</strong> [[Paper]](https://arxiv.org/abs/2509.08522)
 
-- <strong>黄嘉昕</strong>, 刘涵裕, 马运圣, 沈健, 郑义林, 温嘉懿, 宋智功* (2025). 人形机器人设计与模仿学习：基于频域增强的扩散策略. <strong>《机器人》（已录用）.</strong> [[Paper]](https://)
+- Hanyu Liu, Qian Li, <strong>Jiaxin Huang</strong>, Xinyi Wang, Yunsheng Ma, Tao Jian and Zhigong Song* (2027). NeuroSPS: A sensorimotor-inspired policy for semantic, proprioceptive, and smooth robotic manipulation. <strong>Neurocomputing.</strong> [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0925231226029541?via%3Dihub)
 
-- 马运圣, 刘涵裕, <strong>黄嘉昕</strong>, 温嘉懿, 郑义林, 任轲强, 蹇涛, 王志华, 宋智功* (2025). 触觉分形夹爪：面向力反馈遥操作抓取的设计与应用. <strong>《机器人》.</strong> [[Paper]](https://kns.cnki.net/kcms2/article/abstract?v=5qKCSu-RHiiZ82DdrInPylfXL2Ew5GwrB7mo-EYL_uFW69rOKvCHGGQ9WT_Ts4X9Coy0WTpSW4pDd9lI4v2cK_tVfuI69d3FNceBHCOkGiAf818Nbfe9fdR6hUMAH8bZ_egdcUyoRfcBsYTOQdXVLq5tRbq3Ofx6YKiMWENnp3-vUhnvMiPTLddkeham2SmBpjh3TU9LEHY&uniplatform=NZKPT&captchaId=392d5757-4e9a-42c0-afc4-85d7b53416a6)
+- <strong>黄嘉昕</strong>, 刘涵裕, 马运圣, 沈健, 郑义林, 温嘉懿, 宋智功* (2026). 人形机器人设计与模仿学习：基于频域增强的扩散策略. <strong>《机器人》.</strong> [[Paper]](https://kns.cnki.net/kcms2/article/abstract?v=mR8paNqPZxpNsCehhsmnPPFqwD7arCesoZLL74uiQpgOO267yDzfZAggB62wfe-jl79F6Bz9kbIZURsX0T1qYi_OT1w5voLxE9NFJ-7qknRy9vAh1Rtj5oXmZHDDbCnchLRMDnBFtClKOVOWa7Alj1zQvZEMaMox7FB6eaOU0BL2jadLof_gxbJ_lYFrb6ECV_Qwm_rAHuk&uniplatform=NZKPT&captchaId=03597bef-8248-4506-9a00-cd4e2161cacc)
+
+- 马运圣, 刘涵裕, <strong>黄嘉昕</strong>, 温嘉懿, 郑义林, 任轲强, 蹇涛, 王志华, 宋智功* (2026). 触觉分形夹爪：面向力反馈遥操作抓取的设计与应用. <strong>《机器人》.</strong> [[Paper]](https://kns.cnki.net/kcms2/article/abstract?v=5qKCSu-RHiiZ82DdrInPylfXL2Ew5GwrB7mo-EYL_uFW69rOKvCHGGQ9WT_Ts4X9Coy0WTpSW4pDd9lI4v2cK_tVfuI69d3FNceBHCOkGiAf818Nbfe9fdR6hUMAH8bZ_egdcUyoRfcBsYTOQdXVLq5tRbq3Ofx6YKiMWENnp3-vUhnvMiPTLddkeham2SmBpjh3TU9LEHY&uniplatform=NZKPT&captchaId=392d5757-4e9a-42c0-afc4-85d7b53416a6)
+
+- 王心宜, 马运圣, 李倩, <strong>黄嘉昕</strong>, 刘涵裕, 蹇涛, 宋智功* (2026). 基于触觉感知的机器人稳定抓取综述. <strong>《机器人》.</strong> [[Paper]](https://kns.cnki.net/kcms2/article/abstract?v=mR8paNqPZxo1Fsm3uElNUqylzVsUxHTXCsj41lJU6aDNyJrzc2F8uDPcUBJC90LEXerrZugBHwM4K-tFucJawAj57KGISqq6MERYgbW86PXqBgKMeyCXEYubvwcxz2gtlyJtyrXYKaQDqP4dnWDUcRXTmPnhxQUCe5GvxtvFuvS02gmUVZ-cPv4I96T04rUep2bqt2mJAUM&uniplatform=NZKPT&captchaId=923798ae-b8be-4ac5-afe3-df24e39daf42)
 
 - 硕士期间--发明专利授权8项, 另有发明专利在审2项.
