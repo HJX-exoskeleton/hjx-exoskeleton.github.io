@@ -13,8 +13,8 @@ M.E., Robot Engineering, Jiangnan University, 2023—2026.\
 B.E., Mechanism Design, Manufacture and Automation, Nanjing Institute of Technology, 2019—2023.
 
 #### Research Interests
-Artificial Intelligence Generated Content, Embodied Intelligence, Humanoid Robot,\
-Imitation Learning, Reinforcement Learning, Exoskeleton, Dexterous Hand.
+Artificial Intelligence Generated Content, Embodied Intelligence, Exoskeleton, Humanoid Robot,\
+Imitation Learning, Reinforcement Learning, Dexterous Hand, Tactile Perception.
 
 #### Internship Experience
 2024.3.4 —— 2024.7.1 ： 求之科技（无锡）有限公司\
