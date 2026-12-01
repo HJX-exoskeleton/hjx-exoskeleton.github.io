@@ -25,4 +25,4 @@
 
 - 王心宜, 马运圣, 李倩, <strong>黄嘉昕</strong>, 刘涵裕, 蹇涛, 宋智功* (2026). 基于触觉感知的机器人稳定抓取综述. <strong>《机器人》.</strong> [[Paper]](https://kns.cnki.net/kcms2/article/abstract?v=mR8paNqPZxo1Fsm3uElNUqylzVsUxHTXCsj41lJU6aDNyJrzc2F8uDPcUBJC90LEXerrZugBHwM4K-tFucJawAj57KGISqq6MERYgbW86PXqBgKMeyCXEYubvwcxz2gtlyJtyrXYKaQDqP4dnWDUcRXTmPnhxQUCe5GvxtvFuvS02gmUVZ-cPv4I96T04rUep2bqt2mJAUM&uniplatform=NZKPT&captchaId=923798ae-b8be-4ac5-afe3-df24e39daf42)
 
-- 硕士期间--发明专利授权8项, 另有发明专利在审2项.
+- 硕士期间--发明专利授权10项.
